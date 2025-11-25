@@ -1,0 +1,5 @@
+{
+  "name": "Gemini 实时天气",
+  "description": "基于 Gemini 搜索增强（Grounding）技术的实时天气预报应用，提供精准的当前天气、未来预测及可视化趋势图。",
+  "requestFramePermissions": []
+}
